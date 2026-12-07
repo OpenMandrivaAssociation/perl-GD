@@ -3,7 +3,7 @@
 Summary:	A perl5 interface to the gd graphics library
 
 Name:		perl-%{modname}
-Version:	2.91
+Version:	2.92
 Release:	1
 License:	Artistic
 Group:		Development/Perl
